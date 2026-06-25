@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PulseBoard - Dashboard</title>
+
+
+   <link rel="stylesheet" href="css/bootstrap.css">
+  
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container-fluid">
+    <div class="row">
+
+        <!-- Sidebar -->
+        <aside class="col-md-2 sidebar p-3">
+
+            <h3 class="text-center mb-4">PulseBoard</h3>
+
+            <div class="list-group">
+
+                <a href="index.html"
+                   class="list-group-item list-group-item-action active">
+                    Overview
+                </a>
+
+                <a href="services.html"
+                   class="list-group-item list-group-item-action">
+                    Services
+                </a>
+
+                <a href="alerts.html"
+                   class="list-group-item list-group-item-action">
+                    Alerts
+                </a>
+
+                <a href="logs.html"
+                   class="list-group-item list-group-item-action">
+                    Logs
+                </a>
+
+                <a href="settings.html"
+                   class="list-group-item list-group-item-action">
+                    Settings
+                </a>
+
+            </div>
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="col-md-10">
+
+            <!-- Header -->
+            <div class="d-flex justify-content-between align-items-center mb-4">
+
+                <div>
+                    <h2 class="fw-bold">Infrastructure Overview</h2>
+                    <p class="text-muted">
+                        Cloud Monitoring Dashboard
+                    </p>
+                </div>
+
+                <button class="btn btn-primary">
+                    Refresh Data
+                </button>
+
+            </div>
+
+            <!-- Metric Cards -->
+            <div class="row g-4 mb-4">
+
+                <!-- CPU -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="card dashboard-card h-100">
+
+                        <div class="card-body">
+
+                            <h6 class="text-muted">
+                                CPU Usage
+                            </h6>
+
+                            <h2 class="fw-bold text-success">
+                                68%
+                            </h2>
+
+                            <div class="progress mt-3">
+                                <div class="progress-bar bg-success"
+                                     style="width:68%">
+                                </div>
+                            </div>
+
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Memory -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="card dashboard-card h-100">
+
+                        <div class="card-body">
+
+                            <h6 class="text-muted">
+                                Memory Usage
+                            </h6>
+
+                            <h2 class="fw-bold text-warning">
+                                82%
+                            </h2>
+
+                            <div class="progress mt-3">
+                                <div class="progress-bar bg-warning"
+                                     style="width:82%">
+                                </div>
+                            </div>
+
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Disk -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="card dashboard-card h-100">
+
+                        <div class="card-body">
+
+                            <h6 class="text-muted">
+                                Disk Usage
+                            </h6>
+
+                            <h2 class="fw-bold text-danger">
+                                91%
+                            </h2>
+
+                            <div class="progress mt-3">
+                                <div class="progress-bar bg-danger"
+                                     style="width:91%">
+                                </div>
+                            </div>
+
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Network -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="card dashboard-card h-100">
+
+                        <div class="card-body">
+
+                            <h6 class="text-muted">
+                                Network Traffic
+                            </h6>
+
+                            <h2 class="fw-bold text-success">
+                                55%
+                            </h2>
+
+                            <div class="progress mt-3">
+                                <div class="progress-bar bg-success"
+                                     style="width:55%">
+                                </div>
+                            </div>
+
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Services + Alerts -->
+            <div class="row">
+
+                <!-- Service Status -->
+                <div class="col-lg-8 mb-4">
+
+                    <div class="card dashboard-card">
+
+                        <div class="card-header">
+                            <h5 class="mb-0">
+                                Service Health Status
+                            </h5>
+                        </div>
+
+                        <div class="list-group list-group-flush">
+
+                            <div class="list-group-item">
+
+                                <div class="d-flex justify-content-between align-items-center">
+
+                                    <div>
+                                        <h6 class="mb-1">
+                                            Authentication Service
+                                        </h6>
+
+                                        <small class="text-muted">
+                                            auth-prod-01
+                                        </small>
+                                    </div>
+
+                                    <span class="badge bg-success">
+                                        Operational
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+                            <div class="list-group-item">
+
+                                <div class="d-flex justify-content-between align-items-center">
+
+                                    <div>
+                                        <h6 class="mb-1">
+                                            Payment API
+                                        </h6>
+
+                                        <small class="text-muted">
+                                            pay-prod-02
+                                        </small>
+                                    </div>
+
+                                    <span class="badge bg-warning text-dark">
+                                        Degraded
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+                            <div class="list-group-item">
+
+                                <div class="d-flex justify-content-between align-items-center">
+
+                                    <div>
+                                        <h6 class="mb-1">
+                                            Analytics Engine
+                                        </h6>
+
+                                        <small class="text-muted">
+                                            analytics-prod
+                                        </small>
+                                    </div>
+
+                                    <span class="badge bg-danger">
+                                        Down
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Recent Alerts -->
+                <div class="col-lg-4">
+
+                    <div class="card dashboard-card">
+
+                        <div class="card-header">
+                            <h5 class="mb-0">
+                                Recent Alerts
+                            </h5>
+                        </div>
+
+                        <div class="card-body">
+
+                            <div class="alert alert-danger">
+                                Analytics Engine Down
+                            </div>
+
+                            <div class="alert alert-warning">
+                                High Memory Usage
+                            </div>
+
+                            <div class="alert alert-info">
+                                Backup Completed Successfully
+                            </div>
+
+                            <div class="alert alert-secondary">
+                                Scheduled Maintenance Tonight
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Footer -->
+            <div class="text-center mt-5 text-muted">
+                © 2026 PulseBoard Infrastructure Monitoring
+            </div>
+
+        </main>
+
+    </div>
+</div>
+
+</body>
+</html>
